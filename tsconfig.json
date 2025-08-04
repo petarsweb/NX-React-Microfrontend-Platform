@@ -1,0 +1,25 @@
+{
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["./*"]
+    }
+  },
+  "extends": "./tsconfig.base.json",
+  "compileOnSave": false,
+  "files": [],
+  "references": [
+    {
+      "path": "./apps/shell"
+    },
+    {
+      "path": "./libs/shared/types"
+    },
+    {
+      "path": "./apps/routing-table"
+    },
+    {
+      "path": "./libs/shared/ui"
+    }
+  ]
+}
